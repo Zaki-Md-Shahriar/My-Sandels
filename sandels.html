@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover comfortable, vacation-ready sandals at BeachStep in Cox's Bazar. Browse our collection and call to order.">
+  <title>BeachStep | Step Into Vacation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="BeachStep home"><span class="logo-mark">B</span> Beach<span>Step</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">Why BeachStep</a>
+      <a class="nav-call" href="tel:+8801713111222">Call Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">COX'S BAZAR • SUN • SAND • SEA</p>
+        <h1>Step into<br><em>vacation mode.</em></h1>
+        <p class="hero-copy">Easygoing sandals for seaside days, sunset walks and every little adventure in between.</p>
+        <a class="button button-light" href="#collection">Explore the collection <span>→</span></a>
+      </div>
+      <div class="hero-note"><span class="sun-icon">☼</span> Made for your beach days</div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow">YOUR BEACH DAY ESSENTIAL</p>
+      <h2>Good days start<br>with the <em>right steps.</em></h2>
+      <p>Find your next favourite pair at BeachStep. Browse our selection of relaxed, everyday styles for men and women, then give us a call to order.</p>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FIND YOUR PAIR</p>
+          <h2>The <em>collection</em></h2>
+        </div>
+        <p class="section-side-note">Vacation-ready comfort<br>for every kind of getaway.</p>
+      </div>
+      <div class="filter-row" aria-label="Filter products">
+        <button class="filter active" data-filter="All">All sandals</button>
+        <button class="filter" data-filter="Men">Men</button>
+        <button class="filter" data-filter="Women">Women</button>
+        <button class="filter" data-filter="Unisex">Unisex</button>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="why-section" id="about">
+      <div class="why-photo" role="img" aria-label="Sunny tropical beach"></div>
+      <div class="why-content">
+        <p class="eyebrow">A LITTLE MORE HOLIDAY IN EVERY STEP</p>
+        <h2>Made for days<br>that feel <em>like summer.</em></h2>
+        <div class="benefit"><span>01</span><div><h3>Easy everyday style</h3><p>Relaxed looks that work from the shore to the street.</p></div></div>
+        <div class="benefit"><span>02</span><div><h3>Comfort for exploring</h3><p>Find a pair that feels right for your day out.</p></div></div>
+        <div class="benefit"><span>03</span><div><h3>Simple to order</h3><p>See something you like? Call BeachStep directly.</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div class="contact-card">
+        <p class="eyebrow">YOUR NEXT PAIR IS A CALL AWAY</p>
+        <h2>Ready to find<br>your <em>beach steps?</em></h2>
+        <p>For product details, sizes and orders, get in touch with BeachStep.</p>
+        <a class="button button-dark" href="tel:+8801713111222">Call +880 1713-111222 <span>↗</span></a>
+        <p class="location">⌖ Cox's Bazar, Bangladesh</p>
+      </div>
+      <div class="contact-art"><span class="art-sun">☼</span><span class="art-word">SEA<br>YOU<br>SOON.</span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#home"><span class="logo-mark">B</span> Beach<span>Step</span></a>
+    <p>Take the scenic route.</p>
+    <a href="tel:+8801713111222">+880 1713-111222</a>
+    <small>© <span id="year"></span> BeachStep. All rights reserved.</small>
+  </footer>
+
+  <dialog class="product-dialog" id="product-dialog">
+    <button class="dialog-close" aria-label="Close details">×</button>
+    <div class="dialog-image" id="dialog-image"></div>
+    <div class="dialog-info">
+      <p class="eyebrow" id="dialog-category"></p>
+      <h2 id="dialog-name"></h2>
+      <p class="dialog-price" id="dialog-price"></p>
+      <p id="dialog-description"></p>
+      <p class="dialog-size" id="dialog-size"></p>
+      <a class="button button-dark" href="tel:+8801713111222">Call to order <span>↗</span></a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
